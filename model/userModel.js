@@ -11,6 +11,12 @@ const userSchema = new Schema({
     password:{
         type:String,
     },
+    otp:{
+        type:String,
+    },
+    otpExpiry:{
+        type:Date,
+    },
     status: {
     type: String,
     enum: ['pending', 'approved', 'rejected'],
